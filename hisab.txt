@@ -3,3 +3,4 @@ aaj ka hisab 12000
 18 april ka hisaab 15500
 20 april ka hisab
 25 april ka hisab - 20000
+space remove
